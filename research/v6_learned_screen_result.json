@@ -1,0 +1,206 @@
+{
+  "protocol": {
+    "cutoffExclusive": "2025-08-11",
+    "innerFolds": 3,
+    "outerFolds": 6,
+    "foldDraws": 365,
+    "update": "one online ridge logistic update per draw, after scoring; target presence; no future observations",
+    "selection": "same inner gate and robust score as screen 1",
+    "warning": "Second exploratory screening on already reused historical folds. No independent confirmation and no forecast output.",
+    "iidBaseline": 0.43895690001767923
+  },
+  "models": [
+    {
+      "name": "V5",
+      "eta": 0,
+      "l2": 0,
+      "anchor": 1
+    },
+    {
+      "name": "learned_slow",
+      "eta": 0.02,
+      "l2": 0.08,
+      "anchor": 0
+    },
+    {
+      "name": "learned_medium",
+      "eta": 0.08,
+      "l2": 0.08,
+      "anchor": 0
+    },
+    {
+      "name": "learned_fast",
+      "eta": 0.2,
+      "l2": 0.08,
+      "anchor": 0
+    },
+    {
+      "name": "learned_shrunk",
+      "eta": 0.05,
+      "l2": 0.5,
+      "anchor": 0
+    },
+    {
+      "name": "V5_residual_slow",
+      "eta": 0.02,
+      "l2": 0.15,
+      "anchor": 0.15
+    },
+    {
+      "name": "V5_residual_medium",
+      "eta": 0.08,
+      "l2": 0.15,
+      "anchor": 0.15
+    }
+  ],
+  "data": {
+    "rows": 7157,
+    "first": "2005-10-01",
+    "last": "2025-08-10"
+  },
+  "outer": [
+    {
+      "start": "2019-06-28",
+      "end": "2020-07-22",
+      "selected": "V5",
+      "wins": 173,
+      "v5Wins": 173
+    },
+    {
+      "start": "2020-07-23",
+      "end": "2021-07-26",
+      "selected": "V5",
+      "wins": 164,
+      "v5Wins": 164
+    },
+    {
+      "start": "2021-07-27",
+      "end": "2022-07-30",
+      "selected": "V5",
+      "wins": 178,
+      "v5Wins": 178
+    },
+    {
+      "start": "2022-07-31",
+      "end": "2023-08-03",
+      "selected": "V5",
+      "wins": 155,
+      "v5Wins": 155
+    },
+    {
+      "start": "2023-08-04",
+      "end": "2024-08-06",
+      "selected": "learned_shrunk",
+      "wins": 158,
+      "v5Wins": 178
+    },
+    {
+      "start": "2024-08-07",
+      "end": "2025-08-10",
+      "selected": "learned_fast",
+      "wins": 162,
+      "v5Wins": 171
+    }
+  ],
+  "overall": {
+    "n": 2190,
+    "wins": 990,
+    "v5Wins": 1019,
+    "strict": 0.4520547945205479,
+    "v5Strict": 0.46529680365296805
+  },
+  "fixedDiagnostics": [
+    {
+      "name": "V5",
+      "mean": 0.46529680365296805,
+      "positiveVsV5": 0,
+      "foldRates": [
+        0.473972602739726,
+        0.44931506849315067,
+        0.4876712328767123,
+        0.4246575342465753,
+        0.4876712328767123,
+        0.4684931506849315
+      ]
+    },
+    {
+      "name": "learned_slow",
+      "mean": 0.4575342465753425,
+      "positiveVsV5": 2,
+      "foldRates": [
+        0.4547945205479452,
+        0.4191780821917808,
+        0.5123287671232877,
+        0.4684931506849315,
+        0.4438356164383562,
+        0.4465753424657534
+      ]
+    },
+    {
+      "name": "learned_medium",
+      "mean": 0.445662100456621,
+      "positiveVsV5": 2,
+      "foldRates": [
+        0.4301369863013699,
+        0.42191780821917807,
+        0.5068493150684932,
+        0.4410958904109589,
+        0.42191780821917807,
+        0.4520547945205479
+      ]
+    },
+    {
+      "name": "learned_fast",
+      "mean": 0.452054794520548,
+      "positiveVsV5": 2,
+      "foldRates": [
+        0.40821917808219177,
+        0.4273972602739726,
+        0.4904109589041096,
+        0.4767123287671233,
+        0.4657534246575342,
+        0.4438356164383562
+      ]
+    },
+    {
+      "name": "learned_shrunk",
+      "mean": 0.4529680365296804,
+      "positiveVsV5": 3,
+      "foldRates": [
+        0.4191780821917808,
+        0.46301369863013697,
+        0.4904109589041096,
+        0.4657534246575342,
+        0.4328767123287671,
+        0.4465753424657534
+      ]
+    },
+    {
+      "name": "V5_residual_slow",
+      "mean": 0.44885844748858444,
+      "positiveVsV5": 1,
+      "foldRates": [
+        0.4520547945205479,
+        0.3972602739726027,
+        0.4958904109589041,
+        0.42191780821917807,
+        0.46301369863013697,
+        0.46301369863013697
+      ]
+    },
+    {
+      "name": "V5_residual_medium",
+      "mean": 0.4410958904109588,
+      "positiveVsV5": 2,
+      "foldRates": [
+        0.4328767123287671,
+        0.40273972602739727,
+        0.5068493150684932,
+        0.4602739726027397,
+        0.4328767123287671,
+        0.410958904109589
+      ]
+    }
+  ],
+  "upstreamCommit": "db5bec22342b7241106569ca72ec7de81fd57296"
+}
