@@ -1,0 +1,33 @@
+{
+  "trial_id": "presence_equal_2026-11-29",
+  "model": "V6_presence_equal",
+  "branch": "research/v6-nested-walkforward",
+  "mode": "prospective paper research only",
+  "start_date": "2026-11-29",
+  "end_date": "2026-12-12",
+  "checkpoint_dates": [
+    "2026-12-05",
+    "2026-12-12"
+  ],
+  "planned_calendar_draws": 14,
+  "initial_cutoff": "2026-11-28",
+  "initial_upstream_commit": "db5bec22342b7241106569ca72ec7de81fd57296",
+  "weights": {
+    "c30": 0.25,
+    "c365": 0.25,
+    "p30": 0.25,
+    "p365": 0.25
+  },
+  "feature_definition": "cW counts every suffix occurrence across preceding W draws; pW counts draws containing suffix; cross-sectional population z-score across all 100 labels; ties smaller numeric suffix first",
+  "selection": "exactly 10 distinct suffixes",
+  "strict_success": "distinct_hits >= 3",
+  "iid_baseline": 0.43895690001767923,
+  "expected_random_total_nhay": 2.7,
+  "freeze": "No weight, candidate, feature, tie-break, selection-size or threshold changes until trial ends. Missing/late forecasts excluded; no backfill. Calendar end fixed; disclose valid count if <14.",
+  "lock": "Forecast commit and generation before 18:00 ICT target date; target data_cutoff must equal preceding calendar date; if prior result not available, do not invent.",
+  "forecast_path": "forecasts/v6_presence_equal/YYYY-MM-DD.json",
+  "settlement_path": "evaluation/v6_presence_equal_prospective/YYYY-MM-DD.json",
+  "summary_path": "evaluation/v6_presence_equal_prospective/summary.json",
+  "source": "khiemdoan/vietnam-lottery-xsmb-analysis/data/xsmb-2-digits.csv, pinned commit per forecast/settlement",
+  "notes": "Paper experiment distinct from V5; do not change main. Full prior data accessible; frozen feature windows 30/365 draws."
+}
