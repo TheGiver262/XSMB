@@ -1,0 +1,46 @@
+{
+  "trial_id": "presence_equal_2026-11-29",
+  "as_of": "2026-11-29",
+  "calendar_days_elapsed": 1,
+  "planned_days": 14,
+  "n": 1,
+  "wins": 1,
+  "losses": 0,
+  "win_rate": 1,
+  "baseline": 0.43895690001767923,
+  "delta_pp": 56.10430999823208,
+  "rolling7": {
+    "n": 1,
+    "wins": 1,
+    "rate": 1
+  },
+  "distribution": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "total_nhay": 4,
+  "mean_nhay_per_draw": 4,
+  "mean_nhay_per_pick": 0.4,
+  "mean_distinct_hits": 4,
+  "multi_hit": 0,
+  "pair_cohit": 6,
+  "pair_rate": 0.13333333333333333,
+  "triple_cohit": 4,
+  "triple_rate": 0.03333333333333333,
+  "pending": [],
+  "reconcile_required": [
+    "2026-11-29"
+  ],
+  "settlement_commits": [
+    "28333189a8037ebccf6c0c93b5b837686d281feb"
+  ]
+}
