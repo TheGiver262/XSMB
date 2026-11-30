@@ -1,6 +1,6 @@
 {
-  "target_date": "2026-11-29",
-  "station": "Thai Binh",
+  "target_date": "2026-11-30",
+  "station": "Ha Noi",
   "model": "V5_set10_3plus",
   "selected_scheme": {
     "name": "marginal_top10",
@@ -10,101 +10,101 @@
   },
   "top10": [
     "24",
-    "99",
     "92",
     "83",
-    "17",
+    "99",
     "91",
-    "69",
-    "95",
+    "17",
+    "52",
     "14",
+    "95",
     "79"
   ],
   "detail": [
     {
       "number": "24",
-      "base_score": 1.8809293416424793,
+      "base_score": 1.8300139627662373,
       "is_double": false,
       "reverse": "42",
-      "reverse_base_score": -0.7662562993949924,
-      "regime_reverse_z": -0.19339902542791018
+      "reverse_base_score": -0.9195027514625185,
+      "regime_reverse_z": -0.3041189019610928
+    },
+    {
+      "number": "92",
+      "base_score": 1.7662771425993289,
+      "is_double": false,
+      "reverse": "29",
+      "reverse_base_score": 0.6178685356707916,
+      "regime_reverse_z": -1.379502412011086
+    },
+    {
+      "number": "83",
+      "base_score": 1.6325139909981063,
+      "is_double": false,
+      "reverse": "38",
+      "reverse_base_score": -1.5537205402790597,
+      "regime_reverse_z": 1.7034579004275734
     },
     {
       "number": "99",
-      "base_score": 1.8441234780882532,
+      "base_score": 1.5312019212593504,
       "is_double": true,
       "reverse": null,
       "reverse_base_score": null,
       "regime_reverse_z": 0.0
     },
     {
-      "number": "92",
-      "base_score": 1.7473159601508708,
+      "number": "91",
+      "base_score": 1.5184509521213028,
       "is_double": false,
-      "reverse": "29",
-      "reverse_base_score": 0.2583232857503136,
-      "regime_reverse_z": -1.475634963606498
-    },
-    {
-      "number": "83",
-      "base_score": 1.5505547143763327,
-      "is_double": false,
-      "reverse": "38",
-      "reverse_base_score": -1.2550126465128244,
-      "regime_reverse_z": 1.743038922025466
+      "reverse": "19",
+      "reverse_base_score": -0.8538801403797518,
+      "regime_reverse_z": -0.6305981483513426
     },
     {
       "number": "17",
-      "base_score": 1.3244286119872277,
+      "base_score": 1.4846635540920774,
       "is_double": false,
       "reverse": "71",
-      "reverse_base_score": 0.15528685291295138,
-      "regime_reverse_z": 0.10491709080139287
+      "reverse_base_score": -0.05140463802930532,
+      "regime_reverse_z": -0.07357082116472144
     },
     {
-      "number": "91",
-      "base_score": 1.298959518300641,
+      "number": "52",
+      "base_score": 1.4386090834510021,
       "is_double": false,
-      "reverse": "19",
-      "reverse_base_score": -0.8578692866226221,
-      "regime_reverse_z": -0.4318602648649746
-    },
-    {
-      "number": "69",
-      "base_score": 1.1657464133114628,
-      "is_double": false,
-      "reverse": "96",
-      "reverse_base_score": -0.14926710233814475,
-      "regime_reverse_z": 1.2084624230180665
-    },
-    {
-      "number": "95",
-      "base_score": 1.1306115286015344,
-      "is_double": false,
-      "reverse": "59",
-      "reverse_base_score": -0.1380055773917646,
-      "regime_reverse_z": 0.9978175027646179
+      "reverse": "25",
+      "reverse_base_score": -0.16006747113309727,
+      "regime_reverse_z": 0.7224982448803481
     },
     {
       "number": "14",
-      "base_score": 1.115561338489931,
+      "base_score": 1.1437037338273428,
       "is_double": false,
       "reverse": "41",
-      "reverse_base_score": -0.8194272870034467,
-      "regime_reverse_z": -1.7896519280583958
+      "reverse_base_score": -0.5195621233668617,
+      "regime_reverse_z": -2.076305971455131
+    },
+    {
+      "number": "95",
+      "base_score": 1.0481017267549806,
+      "is_double": false,
+      "reverse": "59",
+      "reverse_base_score": -0.4493434042336172,
+      "regime_reverse_z": 0.933765235595214
     },
     {
       "number": "79",
-      "base_score": 1.0344945163753643,
+      "base_score": 1.024417793893678,
       "is_double": false,
       "reverse": "97",
-      "reverse_base_score": -0.5335298338877101,
-      "regime_reverse_z": 0.20918682643349795
+      "reverse_base_score": -0.6341686519862744,
+      "regime_reverse_z": 0.1096342271233634
     }
   ],
-  "data_cutoff": "2026-11-28",
-  "generated_at_ict": "2026-11-29T14:23:17.711337+07:00",
-  "lock_deadline_ict": "2026-11-29T18:00:00+07:00",
+  "data_cutoff": "2026-11-29",
+  "generated_at_ict": "2026-11-30T15:16:18.958023+07:00",
+  "lock_deadline_ict": "2026-11-30T18:00:00+07:00",
   "strict_success_rule": "at least 3 distinct selected suffixes appear among 27 positions",
   "prospective_status": "valid_only_if_locked_before_target_draw"
 }
