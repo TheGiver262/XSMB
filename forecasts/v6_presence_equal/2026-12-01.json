@@ -1,0 +1,33 @@
+{
+  "target_date": "2026-12-01",
+  "data_cutoff": "2026-11-30",
+  "history_draws": 7630,
+  "history_first": "2005-10-01",
+  "top10": [
+    "14",
+    "52",
+    "17",
+    "91",
+    "92",
+    "83",
+    "34",
+    "94",
+    "24",
+    "32"
+  ],
+  "model": "V6_presence_equal",
+  "trial_id": "presence_equal_2026-11-29",
+  "weights": {
+    "c30": 0.25,
+    "c365": 0.25,
+    "p30": 0.25,
+    "p365": 0.25
+  },
+  "generated_at_ict": "2026-12-01T09:41:10+07:00",
+  "lock_deadline_ict": "2026-12-01T18:00:00+07:00",
+  "upstream_commit": "e6f2b88e9ed493db1e6e3304e89b111c8b490016",
+  "upstream_blob": "ad2bdb769fd5b590382eb6a7fa78f3338dc9904d",
+  "predictor_commit": "c4d561f86469eb5fa86d95584d32af72e1841077",
+  "protocol_commit": "e41fc1873d4132bb04c47d14b4f488670ec80c3f",
+  "mode": "paper"
+}
