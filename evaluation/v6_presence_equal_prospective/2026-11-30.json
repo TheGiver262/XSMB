@@ -19,11 +19,11 @@
     "51",
     "32"
   ],
-  "source": "https://xoso.com.vn/xsmb-30-11-2026.html",
-  "source_type": "fallback",
-  "reconcile_required": true,
-  "upstream_latest_commit": "44bd7533549171ea19c66e025719e7bea7937af9",
-  "upstream_latest_date": "2026-11-29",
+  "source": "https://github.com/khiemdoan/vietnam-lottery-xsmb-analysis/blob/e6f2b88e9ed493db1e6e3304e89b111c8b490016/data/xsmb-2-digits.csv",
+  "source_type": "upstream",
+  "reconcile_required": false,
+  "upstream_latest_commit": "e6f2b88e9ed493db1e6e3304e89b111c8b490016",
+  "upstream_latest_date": "2026-11-30",
   "actual_suffixes": [
     "69",
     "01",
@@ -73,5 +73,13 @@
   "pair_cohit": 6,
   "triple_cohit": 4,
   "win": true,
-  "settled_at_ict": "2026-11-30T21:14:07+07:00"
+  "settled_at_ict": "2026-11-30T21:14:07+07:00",
+  "upstream_commit": "e6f2b88e9ed493db1e6e3304e89b111c8b490016",
+  "upstream_blob": "ad2bdb769fd5b590382eb6a7fa78f3338dc9904d",
+  "reconciled_at_ict": "2026-12-01T09:41:10+07:00",
+  "reconciliation": {
+    "previous_source": "https://xoso.com.vn/xsmb-30-11-2026.html",
+    "matched_positions": 27,
+    "discrepancies": []
+  }
 }
