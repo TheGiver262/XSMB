@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "artifact_type": "retrospective_reconstruction",
+  "trial_id": "presence_equal_2026-11-29",
+  "model": "V6_presence_equal",
+  "target_date": "2026-12-02",
+  "data_cutoff": "2026-12-01",
+  "status": "RETROSPECTIVE_VERIFIED",
+  "prospective_eligible": false,
+  "reason": "No immutable forecast file committed before 18:00 ICT on 2026-12-02. This is a post hoc reconstruction, not an original forecast; must not be counted in prospective results.",
+  "source": {
+    "repository": "khiemdoan/vietnam-lottery-xsmb-analysis",
+    "file": "data/xsmb-2-digits.csv",
+    "commit": "cbe266979160115acdd4d688833b935e8a5159e2",
+    "blob_sha": "3875ec24205bdcf17c8c5db5881443ff124e8da7"
+  },
+  "predictor": {
+    "repository": "TheGiver262/XSMB",
+    "path": "research/v6_presence_equal_predict.mjs",
+    "commit": "e41fc1873d4132bb04c47d14b4f488670ec80c3f"
+  },
+  "manifest_commit": "e41fc1873d4132bb04c47d14b4f488670ec80c3f",
+  "historical_draws": 7631,
+  "last_historical_date": "2026-12-01",
+  "history_27_suffix_per_draw_verified": true,
+  "weights": {
+    "c30": 0.25,
+    "c365": 0.25,
+    "p30": 0.25,
+    "p365": 0.25
+  },
+  "feature_definitions": "cW: per-occurrence counts in previous W draws; pW: distinct draw presence; cross-sectional population z-score over 100 suffixes; ascending numeric tie-break",
+  "reconstructed_ranked": [
+    {
+      "rank": 1,
+      "suffix": "14",
+      "c30": 16,
+      "p30": 12,
+      "c365": 130,
+      "p365": 111,
+      "score": 2.6490333597432896
+    },
+    {
+      "rank": 2,
+      "suffix": "52",
+      "c30": 12,
+      "p30": 10,
+      "c365": 130,
+      "p365": 112,
+      "score": 2.1470866026203175
+    },
+    {
+      "rank": 3,
+      "suffix": "91",
+      "c30": 11,
+      "p30": 11,
+      "c365": 129,
+      "p365": 110,
+      "score": 2.0809601851354333
+    },
+    {
+      "rank": 4,
+      "suffix": "92",
+      "c30": 15,
+      "p30": 11,
+      "c365": 123,
+      "p365": 98,
+      "score": 1.8978086507990206
+    },
+    {
+      "rank": 5,
+      "suffix": "83",
+      "c30": 15,
+      "p30": 12,
+      "c365": 114,
+      "p365": 101,
+      "score": 1.8671953433482682
+    },
+    {
+      "rank": 6,
+      "suffix": "17",
+      "c30": 14,
+      "p30": 11,
+      "c365": 119,
+      "p365": 100,
+      "score": 1.776982484077729
+    },
+    {
+      "rank": 7,
+      "suffix": "34",
+      "c30": 13,
+      "p30": 11,
+      "c365": 112,
+      "p365": 96,
+      "score": 1.400003545519073
+    },
+    {
+      "rank": 8,
+      "suffix": "94",
+      "c30": 12,
+      "p30": 8,
+      "c365": 114,
+      "p365": 100,
+      "score": 1.183844531356288
+    },
+    {
+      "rank": 9,
+      "suffix": "32",
+      "c30": 12,
+      "p30": 10,
+      "c365": 114,
+      "p365": 93,
+      "score": 1.1748376603030788
+    },
+    {
+      "rank": 10,
+      "suffix": "51",
+      "c30": 10,
+      "p30": 9,
+      "c365": 118,
+      "p365": 98,
+      "score": 1.1593515332026583
+    }
+  ],
+  "validation": {
+    "recalculated_against_frozen_predictor_formula": true,
+    "top10_match": true,
+    "features_match": true,
+    "scores_match": true
+  },
+  "restrictions": {
+    "do_not_write_to": "forecasts/v6_presence_equal/2026-12-02.json",
+    "do_not_settle_as_prospective": true,
+    "do_not_modify_prospective_summary": true,
+    "no_stake_or_pnl": true
+  }
+}
