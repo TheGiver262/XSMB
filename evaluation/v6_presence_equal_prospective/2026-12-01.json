@@ -21,7 +21,7 @@
   ],
   "source": "https://xoso.com.vn/xsmb-01-12-2026.html",
   "source_type": "fallback",
-  "reconcile_required": true,
+  "reconcile_required": false,
   "upstream_latest_commit": "e6f2b88e9ed493db1e6e3304e89b111c8b490016",
   "upstream_latest_date": "2026-11-30",
   "actual_suffixes": [
@@ -73,5 +73,14 @@
   "pair_cohit": 1,
   "triple_cohit": 0,
   "win": false,
-  "settled_at_ict": "2026-12-01T21:34:43+07:00"
+  "settled_at_ict": "2026-12-01T21:34:43+07:00",
+  "reconciliation": {
+    "status": "MATCH",
+    "upstream_commit": "cbe266979160115acdd4d688833b935e8a5159e2",
+    "upstream_blob": "3875ec24205bdcf17c8c5db5881443ff124e8da7",
+    "upstream_date": "2026-12-01",
+    "matched_positions": 27,
+    "reconciled_at_ict": "2026-12-03T12:12:34+07:00",
+    "original_source": "https://xoso.com.vn/xsmb-01-12-2026.html"
+  }
 }
