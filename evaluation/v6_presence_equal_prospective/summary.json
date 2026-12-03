@@ -37,14 +37,13 @@
   "triple_cohit": 8,
   "triple_rate": 0.022222222222222223,
   "pending": [],
-  "reconcile_required": [
-    "2026-12-01"
-  ],
+  "reconcile_required": [],
   "settlement_commits": [
     "4584ffa2803d3a64d44b674132bf13d8c204f871",
     "6cf9795349712771a9ff70bd002b97579a84035a",
     "4c1978dfc2f6d1763eeb06dc81abf2f9d7fdd8bc",
-    "3811e87251cceced8c4d0f330ccd8e12115d2946"
+    "3811e87251cceced8c4d0f330ccd8e12115d2946",
+    "2f5aab56c47e4c5989e316b611cab4064f648ee5"
   ],
-  "last_reconciled_at_ict": "2026-12-01T09:41:10+07:00"
+  "last_reconciled_at_ict": "2026-12-03T12:12:34+07:00"
 }
