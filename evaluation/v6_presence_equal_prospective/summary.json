@@ -1,23 +1,23 @@
 {
   "trial_id": "presence_equal_2026-11-29",
-  "as_of": "2026-12-01",
-  "calendar_days_elapsed": 3,
+  "as_of": "2026-12-03",
+  "calendar_days_elapsed": 5,
   "planned_days": 14,
-  "n": 3,
+  "n": 4,
   "wins": 2,
-  "losses": 1,
-  "win_rate": 0.6666666666666666,
+  "losses": 2,
+  "win_rate": 0.5,
   "baseline": 0.43895690001767923,
-  "delta_pp": 22.77097666489874,
+  "delta_pp": 6.104309998232077,
   "rolling7": {
-    "n": 3,
+    "n": 4,
     "wins": 2,
-    "rate": 0.6666666666666666
+    "rate": 0.5
   },
   "distribution": [
     0,
     0,
-    1,
+    2,
     0,
     2,
     0,
@@ -27,15 +27,15 @@
     0,
     0
   ],
-  "total_nhay": 10,
-  "mean_nhay_per_draw": 3.3333333333333335,
-  "mean_nhay_per_pick": 0.3333333333333333,
-  "mean_distinct_hits": 3.3333333333333335,
+  "total_nhay": 12,
+  "mean_nhay_per_draw": 3,
+  "mean_nhay_per_pick": 0.3,
+  "mean_distinct_hits": 3,
   "multi_hit": 0,
-  "pair_cohit": 13,
-  "pair_rate": 0.0962962962962963,
+  "pair_cohit": 14,
+  "pair_rate": 0.07777777777777778,
   "triple_cohit": 8,
-  "triple_rate": 0.022222222222222223,
+  "triple_rate": 0.016666666666666666,
   "pending": [],
   "reconcile_required": [],
   "settlement_commits": [
@@ -43,7 +43,8 @@
     "6cf9795349712771a9ff70bd002b97579a84035a",
     "4c1978dfc2f6d1763eeb06dc81abf2f9d7fdd8bc",
     "3811e87251cceced8c4d0f330ccd8e12115d2946",
-    "2f5aab56c47e4c5989e316b611cab4064f648ee5"
+    "2f5aab56c47e4c5989e316b611cab4064f648ee5",
+    "022cea6c551e8ba34b3c446014e633f93e9af7fd"
   ],
-  "last_reconciled_at_ict": "2026-12-03T12:12:34+07:00"
+  "last_reconciled_at_ict": "2026-12-04T09:04:29+07:00"
 }
