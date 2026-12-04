@@ -1,0 +1,37 @@
+{
+  "target_date": "2026-12-04",
+  "data_cutoff": "2026-12-03",
+  "history_draws": 7633,
+  "history_first": "2005-10-01",
+  "top10": [
+    "14",
+    "52",
+    "91",
+    "83",
+    "92",
+    "17",
+    "60",
+    "32",
+    "04",
+    "12"
+  ],
+  "model": "V6_presence_equal",
+  "trial_id": "presence_equal_2026-11-29",
+  "weights": {
+    "c30": 0.25,
+    "c365": 0.25,
+    "p30": 0.25,
+    "p365": 0.25
+  },
+  "generated_at_ict": "2026-12-04T09:05:05.115+07:00",
+  "lock_deadline_ict": "2026-12-04T18:00:00+07:00",
+  "upstream_commit": "75e6b66823d88678dbf74de35cffae594ccfe804",
+  "upstream_blob": "2a648b30fc74863817a0b9c1605f8233d74faa80",
+  "upstream_latest_date": "2026-12-03",
+  "predictor_commit": "c4d561f86469eb5fa86d95584d32af72e1841077",
+  "protocol_commit": "e41fc1873d4132bb04c47d14b4f488670ec80c3f",
+  "source_addendum_commit": "31e72fd1eeed3d74ba57832006b03cf13b54bb2d",
+  "mode": "paper",
+  "source_type": "upstream",
+  "reconcile_required": false
+}
