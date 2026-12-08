@@ -1,0 +1,133 @@
+{
+  "artifact_type": "retrospective_reconstruction",
+  "trial_id": "presence_equal_2026-11-29",
+  "model": "V6_presence_equal",
+  "target_date": "2026-12-07",
+  "data_cutoff": "2026-12-06",
+  "status": "RETROSPECTIVE",
+  "prospective_eligible": false,
+  "reason": "Official snapshot returned 404 after deadline",
+  "generated_at_ict": "2026-12-08T20:59:44.963+07:00",
+  "source": {
+    "repository": "khiemdoan/vietnam-lottery-xsmb-analysis",
+    "commit": "751dbee60517b368155686b54be8a85106ad16d5",
+    "blob_sha": "4f392054bbae8298ce935e91aff9e660ddc86b4a",
+    "file": "data/xsmb-2-digits.csv"
+  },
+  "predictor": {
+    "commit": "c4d561f86469eb5fa86d95584d32af72e1841077",
+    "path": "research/v6_presence_equal_predict.mjs"
+  },
+  "manifest_commit": "e41fc1873d4132bb04c47d14b4f488670ec80c3f",
+  "history_draws": 7636,
+  "weights": {
+    "c30": 0.25,
+    "c365": 0.25,
+    "p30": 0.25,
+    "p365": 0.25
+  },
+  "top10": [
+    "14",
+    "92",
+    "91",
+    "52",
+    "83",
+    "17",
+    "04",
+    "32",
+    "12",
+    "60"
+  ],
+  "reconstructed_ranked": [
+    {
+      "rank": 1,
+      "suffix": "14",
+      "c30": 15,
+      "p30": 12,
+      "c365": 127,
+      "p365": 108,
+      "score": 2.5041431922268225
+    },
+    {
+      "rank": 2,
+      "suffix": "92",
+      "c30": 16,
+      "p30": 12,
+      "c365": 122,
+      "p365": 98,
+      "score": 2.1480127566752554
+    },
+    {
+      "rank": 3,
+      "suffix": "91",
+      "c30": 11,
+      "p30": 11,
+      "c365": 125,
+      "p365": 107,
+      "score": 1.9689599284102133
+    },
+    {
+      "rank": 4,
+      "suffix": "52",
+      "c30": 9,
+      "p30": 8,
+      "c365": 130,
+      "p365": 112,
+      "score": 1.7596203697463872
+    },
+    {
+      "rank": 5,
+      "suffix": "83",
+      "c30": 13,
+      "p30": 10,
+      "c365": 114,
+      "p365": 101,
+      "score": 1.5640491093884499
+    },
+    {
+      "rank": 6,
+      "suffix": "17",
+      "c30": 11,
+      "p30": 10,
+      "c365": 120,
+      "p365": 101,
+      "score": 1.5449976823077631
+    },
+    {
+      "rank": 7,
+      "suffix": "04",
+      "c30": 17,
+      "p30": 14,
+      "c365": 98,
+      "p365": 84,
+      "score": 1.3944156804867789
+    },
+    {
+      "rank": 8,
+      "suffix": "32",
+      "c30": 13,
+      "p30": 11,
+      "c365": 113,
+      "p365": 92,
+      "score": 1.3627432604234118
+    },
+    {
+      "rank": 9,
+      "suffix": "12",
+      "c30": 15,
+      "p30": 13,
+      "c365": 100,
+      "p365": 89,
+      "score": 1.3229102227328948
+    },
+    {
+      "rank": 10,
+      "suffix": "60",
+      "c30": 12,
+      "p30": 10,
+      "c365": 111,
+      "p365": 97,
+      "score": 1.2751688923999969
+    }
+  ]
+}
