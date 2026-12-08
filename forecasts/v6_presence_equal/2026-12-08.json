@@ -1,0 +1,131 @@
+{
+  "trial_id": "presence_equal_2026-11-29",
+  "model": "V6_presence_equal",
+  "manifest_commit": "e41fc1873d4132bb04c47d14b4f488670ec80c3f",
+  "source_addendum_commit": "31e72fd1eeed3d74ba57832006b03cf13b54bb2d",
+  "predictor_commit": "c4d561f86469eb5fa86d95584d32af72e1841077",
+  "source": {
+    "repository": "khiemdoan/vietnam-lottery-xsmb-analysis",
+    "file": "data/xsmb-2-digits.csv",
+    "commit": "751dbee60517b368155686b54be8a85106ad16d5",
+    "blob_sha": "4f392054bbae8298ce935e91aff9e660ddc86b4a"
+  },
+  "weights": {
+    "c30": 0.25,
+    "c365": 0.25,
+    "p30": 0.25,
+    "p365": 0.25
+  },
+  "reconcile_required": false,
+  "target_date": "2026-12-08",
+  "data_cutoff": "2026-12-07",
+  "history_draws": 7637,
+  "history_first": "2005-10-01",
+  "top10": [
+    "92",
+    "14",
+    "91",
+    "52",
+    "83",
+    "17",
+    "04",
+    "32",
+    "48",
+    "12"
+  ],
+  "ranked": [
+    {
+      "rank": 1,
+      "suffix": "92",
+      "c30": 17,
+      "c365": 123,
+      "p30": 13,
+      "p365": 99,
+      "score": 2.4632218269714894
+    },
+    {
+      "rank": 2,
+      "suffix": "14",
+      "c30": 13,
+      "c365": 127,
+      "p30": 11,
+      "p365": 108,
+      "score": 2.2702734478962836
+    },
+    {
+      "rank": 3,
+      "suffix": "91",
+      "c30": 11,
+      "c365": 125,
+      "p30": 11,
+      "p365": 107,
+      "score": 2.008063466656447
+    },
+    {
+      "rank": 4,
+      "suffix": "52",
+      "c30": 9,
+      "c365": 129,
+      "p30": 8,
+      "p365": 111,
+      "score": 1.7232148875617366
+    },
+    {
+      "rank": 5,
+      "suffix": "83",
+      "c30": 13,
+      "c365": 114,
+      "p30": 10,
+      "p365": 101,
+      "score": 1.6009547995522266
+    },
+    {
+      "rank": 6,
+      "suffix": "17",
+      "c30": 11,
+      "c365": 119,
+      "p30": 10,
+      "p365": 100,
+      "score": 1.519121248101507
+    },
+    {
+      "rank": 7,
+      "suffix": "04",
+      "c30": 17,
+      "c365": 99,
+      "p30": 14,
+      "p365": 85,
+      "score": 1.5121665778348998
+    },
+    {
+      "rank": 8,
+      "suffix": "32",
+      "c30": 13,
+      "c365": 112,
+      "p30": 11,
+      "p365": 91,
+      "score": 1.3438360679887036
+    },
+    {
+      "rank": 9,
+      "suffix": "48",
+      "c30": 11,
+      "c365": 109,
+      "p30": 10,
+      "p365": 97,
+      "score": 1.1661612590116013
+    },
+    {
+      "rank": 10,
+      "suffix": "12",
+      "c30": 14,
+      "c365": 99,
+      "p30": 12,
+      "p365": 88,
+      "score": 1.1150442363255713
+    }
+  ],
+  "generated_at_ict": "2026-12-08T09:04:32.641+07:00",
+  "prospective_eligible": true,
+  "status": "LOCKED"
+}
