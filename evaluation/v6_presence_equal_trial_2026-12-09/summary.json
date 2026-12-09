@@ -1,0 +1,38 @@
+{
+  "trial_id": "presence_equal_2026-12-09",
+  "start_date": "2026-12-09",
+  "end_date": "2026-12-22",
+  "as_of": "2026-12-09",
+  "planned_days": 14,
+  "calendar_days_elapsed": 0,
+  "n": 0,
+  "wins": 0,
+  "losses": 0,
+  "win_rate": null,
+  "baseline": 0.43895690001767923,
+  "delta_pp": null,
+  "distribution": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "total_nhay": 0,
+  "mean_nhay_per_draw": null,
+  "mean_nhay_per_pick": null,
+  "pair_cohit": 0,
+  "triple_cohit": 0,
+  "retrospective_n": 0,
+  "status": "ACTIVE",
+  "pending": [
+    "2026-12-09"
+  ],
+  "notes": "Fresh trial; prior trial excluded. No completed draws at initialization."
+}
