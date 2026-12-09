@@ -1,0 +1,45 @@
+{
+  "trial_id": "presence_equal_2026-12-09",
+  "model": "V6_presence_equal",
+  "branch": "research/v6-nested-walkforward",
+  "mode": "prospective paper research only",
+  "start_date": "2026-12-09",
+  "end_date": "2026-12-22",
+  "checkpoint_dates": [
+    "2026-12-15",
+    "2026-12-22"
+  ],
+  "final_reconciliation_date": "2026-12-23",
+  "planned_calendar_draws": 14,
+  "initial_cutoff": "2026-12-08",
+  "initial_upstream_commit": "00d1dce05aa2a738e10194ce0ffb12bdefaf9dcc",
+  "initial_history_draws": 7638,
+  "weights": {
+    "c30": 0.25,
+    "c365": 0.25,
+    "p30": 0.25,
+    "p365": 0.25
+  },
+  "feature_definition": "cW occurrences in previous W draws; pW distinct draw presence; population z-score per feature across 100 labels; numeric ascending tie-break",
+  "selection": "exactly 10 distinct two-digit suffixes",
+  "strict_success": "distinct_hits >= 3",
+  "iid_baseline": 0.43895690001767923,
+  "expected_random_total_nhay": 2.7,
+  "predictor_commit": "c4d561f86469eb5fa86d95584d32af72e1841077",
+  "source_addendum_commit": "31e72fd1eeed3d74ba57832006b03cf13b54bb2d",
+  "freeze": "No model, weight, threshold or calendar change. No backfill into prospective; missed dates excluded, separate retrospective only.",
+  "lock": "actual generation and commit before 18:00 ICT; cutoff D-1",
+  "forecast_path": "forecasts/v6_presence_equal_trial_2026-12-09/YYYY-MM-DD.json",
+  "settlement_path": "evaluation/v6_presence_equal_trial_2026-12-09/YYYY-MM-DD.json",
+  "summary_path": "evaluation/v6_presence_equal_trial_2026-12-09/summary.json",
+  "retrospective_forecast_path": "research/v6_presence_equal_retrospective_2026-12-09/YYYY-MM-DD.json",
+  "retrospective_settlement_path": "evaluation/v6_presence_equal_retrospective_2026-12-09/YYYY-MM-DD.json",
+  "previous_trial": "presence_equal_2026-11-29 (preserved, excluded from this trial)",
+  "day1_reference": {
+    "path": "forecasts/v6_presence_equal/2026-12-09.json",
+    "commit": "6aae4bc9d2ba67c03ed789cccd51f5ea8b12370d",
+    "commit_at_ict": "2026-12-09T09:14:49+07:00",
+    "blob": "35b210b6482baee0965910fc4a2b208bd00a162a"
+  },
+  "notes": "Restart authorized before 09 December draw; day 1 reuses already immutable forecast for same date and frozen model. Separate evaluation, no historical mutation or counting same date twice within new trial."
+}
