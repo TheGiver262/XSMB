@@ -2,18 +2,18 @@
   "trial_id": "presence_equal_2026-12-09",
   "start_date": "2026-12-09",
   "end_date": "2026-12-22",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "planned_days": 14,
-  "calendar_days_elapsed": 3,
-  "n": 3,
+  "calendar_days_elapsed": 4,
+  "n": 4,
   "wins": 1,
-  "losses": 2,
-  "win_rate": 0.3333333333333333,
+  "losses": 3,
+  "win_rate": 0.25,
   "baseline": 0.43895690001767923,
-  "delta_pp": -10.562356668434592,
+  "delta_pp": -18.895690001767925,
   "distribution": [
     0,
-    2,
+    3,
     0,
     1,
     0,
@@ -24,30 +24,31 @@
     0,
     0
   ],
-  "total_nhay": 5,
-  "mean_nhay_per_draw": 1.6666666666666667,
-  "mean_nhay_per_pick": 0.16666666666666666,
+  "total_nhay": 6,
+  "mean_nhay_per_draw": 1.5,
+  "mean_nhay_per_pick": 0.15,
   "pair_cohit": 3,
   "triple_cohit": 1,
   "retrospective_n": 0,
   "status": "ACTIVE",
   "pending": [],
-  "notes": "Through 11 Dec; 10 Dec actual and 11 Dec forecast fallback input match upstream 27/27; 11 Dec actual verified by two publishers, upstream reconciliation pending.",
+  "notes": "Through 12 Dec; actual rows 09–11 match pinned upstream 27/27; 12 Dec actual verified by two publishers, upstream reconciliation pending.",
   "multi_hit": 0,
   "rolling7": {
     "window_start": "2026-12-09",
-    "window_end": "2026-12-11",
-    "n": 3,
+    "window_end": "2026-12-12",
+    "n": 4,
     "wins": 1,
-    "losses": 2,
-    "win_rate": 0.3333333333333333
+    "losses": 3,
+    "win_rate": 0.25
   },
   "missing": [],
   "settlements": {
     "2026-12-09": "3b0b7305c53ef0b1d16c0c191a98b321c61fb186",
     "2026-12-10": "aeb1d80c2ae485010708fcc5ef5195120e4bec3c",
-    "2026-12-11": "1ae36a7ed665ce36e646276f59b7039d1af7fc31"
+    "2026-12-11": "1ae36a7ed665ce36e646276f59b7039d1af7fc31",
+    "2026-12-12": "50499c7e346788991a1d42c0b0a4839f50985c6e"
   },
-  "pair_rate": 0.022222222222222223,
-  "triple_rate": 0.002777777777777778
+  "pair_rate": 0.016666666666666666,
+  "triple_rate": 0.0020833333333333333
 }
