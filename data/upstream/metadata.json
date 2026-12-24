@@ -4,20 +4,20 @@
   "integrity_policy": "append-only historical xsmb.csv; cross-file date equality; schema/value checks",
   "license": "MIT",
   "first_date": "2005-10-01",
-  "last_date": "2026-12-23",
-  "observed_draws": 7653,
+  "last_date": "2026-12-24",
+  "observed_draws": 7654,
   "files": {
     "xsmb.csv": {
-      "sha256": "9a9937db5fe7cdf463fc5eb7f784541ac75951f312b2935f04c895ae1d3063de",
-      "bytes": 1087601
+      "sha256": "9c6c7f76679182a7e9dd77e02760de94e32c7d93e4a43999756d76c35f343270",
+      "bytes": 1087744
     },
     "xsmb-2-digits.csv": {
-      "sha256": "b6d47e5ce23786bd00a949d4ed0f127e69cdeacffa9321a000bcd0ed42f11771",
-      "bytes": 683726
+      "sha256": "39f8e591c8b98522195c4280109ff85917d3d3fbbd9fa21daaa9ec090d6a0f1c",
+      "bytes": 683815
     },
     "xsmb-sparse.csv": {
-      "sha256": "6bbfdff9dac781539654f7082fcd61909ec55c3fba407c1a056628156b36959b",
-      "bytes": 1615088
+      "sha256": "9426e1e77bc7bab45e566817429b34200823b4759c5895f0efc204528922199b",
+      "bytes": 1615299
     }
   }
 }
