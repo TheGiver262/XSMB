@@ -1,0 +1,110 @@
+{
+  "target_date": "2026-12-26",
+  "station": "Nam Dinh",
+  "model": "V5_set10_3plus",
+  "selected_scheme": {
+    "name": "marginal_top10",
+    "pair_lambda": 0.0,
+    "reverse_lambda": 0.0,
+    "requires": []
+  },
+  "top10": [
+    "32",
+    "08",
+    "04",
+    "97",
+    "03",
+    "52",
+    "81",
+    "93",
+    "38",
+    "22"
+  ],
+  "detail": [
+    {
+      "number": "32",
+      "base_score": 1.914395965708666,
+      "is_double": false,
+      "reverse": "23",
+      "reverse_base_score": 1.0696453593825332,
+      "regime_reverse_z": 1.684976825885656
+    },
+    {
+      "number": "08",
+      "base_score": 1.8995793123353701,
+      "is_double": false,
+      "reverse": "80",
+      "reverse_base_score": -1.462461846710271,
+      "regime_reverse_z": -0.8025540310305772
+    },
+    {
+      "number": "04",
+      "base_score": 1.7895213481460437,
+      "is_double": false,
+      "reverse": "40",
+      "reverse_base_score": -0.516018400513619,
+      "regime_reverse_z": 1.2872590496283414
+    },
+    {
+      "number": "97",
+      "base_score": 1.6024443210516837,
+      "is_double": false,
+      "reverse": "79",
+      "reverse_base_score": -0.38794348018922703,
+      "regime_reverse_z": 0.5826314684576623
+    },
+    {
+      "number": "03",
+      "base_score": 1.579716112644233,
+      "is_double": false,
+      "reverse": "30",
+      "reverse_base_score": -0.811915968344832,
+      "regime_reverse_z": -0.10435682547506947
+    },
+    {
+      "number": "52",
+      "base_score": 1.5579057795032571,
+      "is_double": false,
+      "reverse": "25",
+      "reverse_base_score": -0.20521997030087957,
+      "regime_reverse_z": 1.2192976486313039
+    },
+    {
+      "number": "81",
+      "base_score": 1.3552388418256172,
+      "is_double": false,
+      "reverse": "18",
+      "reverse_base_score": -0.16651638924825757,
+      "regime_reverse_z": -0.016692145871334576
+    },
+    {
+      "number": "93",
+      "base_score": 1.233292736468024,
+      "is_double": false,
+      "reverse": "39",
+      "reverse_base_score": 0.632153242822121,
+      "regime_reverse_z": 0.09092264160111752
+    },
+    {
+      "number": "38",
+      "base_score": 1.1182869668605462,
+      "is_double": false,
+      "reverse": "83",
+      "reverse_base_score": -1.2438896709618998,
+      "regime_reverse_z": -0.2403405559792607
+    },
+    {
+      "number": "22",
+      "base_score": 1.116401358561272,
+      "is_double": true,
+      "reverse": null,
+      "reverse_base_score": null,
+      "regime_reverse_z": 0.0
+    }
+  ],
+  "data_cutoff": "2026-12-25",
+  "generated_at_ict": "2026-12-26T17:05:29.947935+07:00",
+  "lock_deadline_ict": "2026-12-26T18:00:00+07:00",
+  "strict_success_rule": "at least 3 distinct selected suffixes appear among 27 positions",
+  "prospective_status": "valid_only_if_locked_before_target_draw"
+}
